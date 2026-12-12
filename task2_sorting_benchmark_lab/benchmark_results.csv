@@ -1,0 +1,97 @@
+algorithm,distribution,n,trials,time_seconds,status
+Insertion Sort,Sorted,1000,3,0.00010810,OK
+Merge Sort,Sorted,1000,3,0.00144073,OK
+Quick Sort,Sorted,1000,3,0.00147237,OK
+Timsort (sorted()),Sorted,1000,3,0.00001150,OK
+Insertion Sort,Reversed,1000,3,0.04159370,OK
+Merge Sort,Reversed,1000,3,0.00141143,OK
+Quick Sort,Reversed,1000,3,0.00149100,OK
+Timsort (sorted()),Reversed,1000,3,0.00001227,OK
+Insertion Sort,Random,1000,3,0.02128743,OK
+Merge Sort,Random,1000,3,0.00184067,OK
+Quick Sort,Random,1000,3,0.00154660,OK
+Timsort (sorted()),Random,1000,3,0.00012637,OK
+Insertion Sort,Sorted,5000,3,0.00057033,OK
+Merge Sort,Sorted,5000,3,0.00991233,OK
+Quick Sort,Sorted,5000,3,0.02104667,OK
+Timsort (sorted()),Sorted,5000,3,0.00011430,OK
+Insertion Sort,Reversed,5000,3,2.06690573,OK
+Merge Sort,Reversed,5000,3,0.00807697,OK
+Quick Sort,Reversed,5000,3,0.00794350,OK
+Timsort (sorted()),Reversed,5000,3,0.00005807,OK
+Insertion Sort,Random,5000,3,1.18449110,OK
+Merge Sort,Random,5000,3,0.02886650,OK
+Quick Sort,Random,5000,3,0.02414797,OK
+Timsort (sorted()),Random,5000,3,0.00183290,OK
+Insertion Sort,Sorted,10000,3,0.00352880,OK
+Merge Sort,Sorted,10000,3,0.04252240,OK
+Quick Sort,Sorted,10000,3,0.04627250,OK
+Timsort (sorted()),Sorted,10000,3,0.00023473,OK
+Insertion Sort,Reversed,10000,3,13.15278150,OK
+Merge Sort,Reversed,10000,3,0.04443987,OK
+Quick Sort,Reversed,10000,3,0.04598533,OK
+Timsort (sorted()),Reversed,10000,3,0.00028930,OK
+Insertion Sort,Random,10000,3,4.27550433,OK
+Merge Sort,Random,10000,3,0.07296177,OK
+Quick Sort,Random,10000,3,0.05802813,OK
+Timsort (sorted()),Random,10000,3,0.00427453,OK
+Insertion Sort,Sorted,25000,2,0.00871610,OK
+Merge Sort,Sorted,25000,2,0.10579270,OK
+Quick Sort,Sorted,25000,2,0.12822090,OK
+Timsort (sorted()),Sorted,25000,2,0.00071390,OK
+Insertion Sort,Reversed,25000,1,40.86548170,OK
+Merge Sort,Reversed,25000,2,0.04147700,OK
+Quick Sort,Reversed,25000,2,0.04014485,OK
+Timsort (sorted()),Reversed,25000,2,0.00030375,OK
+Insertion Sort,Random,25000,1,14.67715740,OK
+Merge Sort,Random,25000,2,0.05823370,OK
+Quick Sort,Random,25000,2,0.04701485,OK
+Timsort (sorted()),Random,25000,2,0.00503050,OK
+Insertion Sort,Sorted,50000,2,0.00601095,OK
+Merge Sort,Sorted,50000,2,0.08656365,OK
+Quick Sort,Sorted,50000,2,0.08021350,OK
+Timsort (sorted()),Sorted,50000,2,0.00044575,OK
+Insertion Sort,Reversed,50000,0,N/A,Skipped (O(n^2) cap)
+Merge Sort,Reversed,50000,2,0.08320445,OK
+Quick Sort,Reversed,50000,2,0.08702760,OK
+Timsort (sorted()),Reversed,50000,2,0.00056375,OK
+Insertion Sort,Random,50000,0,N/A,Skipped (O(n^2) cap)
+Merge Sort,Random,50000,2,0.12527790,OK
+Quick Sort,Random,50000,2,0.10079480,OK
+Timsort (sorted()),Random,50000,2,0.01008805,OK
+Insertion Sort,Sorted,100000,2,0.01168450,OK
+Merge Sort,Sorted,100000,2,0.17510655,OK
+Quick Sort,Sorted,100000,2,0.18332965,OK
+Timsort (sorted()),Sorted,100000,2,0.00112220,OK
+Insertion Sort,Reversed,100000,0,N/A,Skipped (O(n^2) cap)
+Merge Sort,Reversed,100000,2,0.17822975,OK
+Quick Sort,Reversed,100000,2,0.18458380,OK
+Timsort (sorted()),Reversed,100000,2,0.00146455,OK
+Insertion Sort,Random,100000,0,N/A,Skipped (O(n^2) cap)
+Merge Sort,Random,100000,2,0.26518730,OK
+Quick Sort,Random,100000,2,0.22335705,OK
+Timsort (sorted()),Random,100000,2,0.02172465,OK
+Insertion Sort,Sorted,500000,1,0.05773270,OK
+Merge Sort,Sorted,500000,1,0.93894320,OK
+Quick Sort,Sorted,500000,1,0.91819490,OK
+Timsort (sorted()),Sorted,500000,1,0.00725150,OK
+Insertion Sort,Reversed,500000,0,N/A,Skipped (O(n^2) cap)
+Merge Sort,Reversed,500000,1,0.93442570,OK
+Quick Sort,Reversed,500000,1,0.94263790,OK
+Timsort (sorted()),Reversed,500000,1,0.00853150,OK
+Insertion Sort,Random,500000,0,N/A,Skipped (O(n^2) cap)
+Merge Sort,Random,500000,1,3.66925410,OK
+Quick Sort,Random,500000,1,1.29814940,OK
+Timsort (sorted()),Random,500000,1,0.13846280,OK
+Insertion Sort,Sorted,1000000,1,0.14118650,OK
+Merge Sort,Sorted,1000000,1,1.98406150,OK
+Quick Sort,Sorted,1000000,1,1.92827140,OK
+Timsort (sorted()),Sorted,1000000,1,0.01380270,OK
+Insertion Sort,Reversed,1000000,0,N/A,Skipped (O(n^2) cap)
+Merge Sort,Reversed,1000000,1,2.10317490,OK
+Quick Sort,Reversed,1000000,1,1.91884380,OK
+Timsort (sorted()),Reversed,1000000,1,0.01597990,OK
+Insertion Sort,Random,1000000,0,N/A,Skipped (O(n^2) cap)
+Merge Sort,Random,1000000,1,3.50328240,OK
+Quick Sort,Random,1000000,1,2.71038310,OK
+Timsort (sorted()),Random,1000000,1,0.28979930,OK
